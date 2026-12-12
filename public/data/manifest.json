@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "sourceCommit": "467e7e6b98fe11c83782e75c9849611cb22cf012",
-  "generatedAt": "2026-10-19T10:34:57.279121Z",
+  "generatedAt": "2026-12-12T16:50:05.246528+00:00",
   "inputs": [
     {
       "path": "audio-originals/manifest.json",
@@ -86,6 +86,10 @@
     {
       "path": "audio-originals/team-audio/normal/10031.m4a",
       "sha256": "edaa5484595e4342afad73e935dec9a91667e8348202a597965bbaddd4eaa3c3"
+    },
+    {
+      "path": "docs/annual-2026-source.json",
+      "sha256": "87b131e188ea92f566f2ed6651c07b69c3829e6ca9863012207a75c0798503c2"
     }
   ],
   "outputs": [
@@ -263,7 +267,8 @@
     "teams": 12,
     "normalTracks": 12,
     "childTracks": 8,
-    "audioTracks": 20
+    "audioTracks": 20,
+    "officialCompletedSeries": 54
   },
   "exclusionRules": [
     "No default song substitution",
@@ -274,7 +279,8 @@
     "sourceChain": "frozen Merge consumer files; original provenance preserved",
     "cueUnit": "seconds, unchanged",
     "durationUnit": "seconds",
-    "bitrateUnit": "bits per second"
+    "bitrateUnit": "bits per second",
+    "teamPoolSource": "Official 2026 annual-finals schedule and stage metadata, cross-checked against the shipped team pool"
   },
   "resources": {
     "originalBytes": 66505007,

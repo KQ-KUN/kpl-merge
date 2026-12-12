@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-10-08T14:01:16.047Z",
-  "asOf": "2026-10-08",
+  "asOf": "2026-12-13",
   "source": {
     "repo": "KQ-KUN/kpl2k",
     "commit": "e6d65d36a03823b1be7cfd0abc206c1c676e764c",
@@ -261,8 +261,8 @@
   },
   "officialAnnual": {
     "snapshot": "docs/annual-2026-source.json",
-    "sha256": "b7580940f4350f2933f5af454b37e0e7215659956f60fdaa9107ddb7e8f17ef7",
-    "retrievedAt": "2026-10-07T09:40:42.444Z",
+    "sha256": "87b131e188ea92f566f2ed6651c07b69c3829e6ca9863012207a75c0798503c2",
+    "retrievedAt": "2026-12-12",
     "sources": [
       {
         "url": "https://prod.comp.smoba.qq.com/leaguesite/leagues/open",
@@ -349,7 +349,18 @@
         "officialName": "长沙TES.A",
         "canonicalId": "10028"
       }
-    ]
+    ],
+    "coverage": {
+      "series": 54,
+      "completed": 54,
+      "final": {
+        "winner": "北京WB",
+        "runnerUp": "北京JDG",
+        "score": "4:3",
+        "date": "2026-11-14",
+        "scheduleId": "KPL2026S3M7W1D1"
+      }
+    }
   },
   "audio": {
     "catalogSource": "app/data/team_anthems.json",
